@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-11-27 16:18 UTC",
-  "total_addressable": "$116,239,500",
+  "last_updated": "2026-11-28 15:11 UTC",
+  "total_addressable": "$115,739,500",
   "capex_tooling_offset": "$103,434,500",
-  "count": 109,
+  "count": 108,
   "validation_summary": {
     "total_scanned": 114,
-    "passed_checks": 109,
-    "rejected_invalid": 5
+    "passed_checks": 108,
+    "rejected_invalid": 6
   },
   "tier_breakdown": {
     "federal": 63,
-    "state_regional": 4,
+    "state_regional": 3,
     "academic_consortia": 10,
     "private_foundations": 32,
     "corporate_and_foundations": 42
   },
   "match_tier_breakdown": {
     "incumbent": 33,
-    "expansion": 32,
+    "expansion": 31,
     "frontier": 44
   },
   "grants": [
@@ -2620,46 +2620,6 @@
       "current_asset": "Campus Engineering Advanced Manufacturing Facility (RAPIDS Cycles 1-6 installed machinery, CMM arms)",
       "future_capability": "Acquires next-gen multi-axis CNC machine tools and industrial robotic arms with 100% Ohio state capital match.",
       "incumbency_basis": "ODHE RAPIDS Rounds 1-6 proven capital allocation track record"
-    },
-    {
-      "id": "choose-ohio-first-stem-equipment",
-      "agency": "OHIO DEPARTMENT OF HIGHER EDUCATION",
-      "category": "STUDENT",
-      "title": "Choose Ohio First (COF) Higher Education STEM Workforce & Capstone Grant",
-      "ceiling": "$100,000 - $500,000",
-      "deadline": "Annual Cycle",
-      "score": "88% Fit",
-      "synopsis": "Competitive state award funding higher education STEM student design teams, hands-on engineering lab hardware, and advanced manufacturing capstone projects.",
-      "pitch": "Directly subsidizes university student engineering teams with dedicated state STEM workforce funding.",
-      "url": "https://highered.ohio.gov/students/pay-for-college/ohio-grants-scholarships/choose-ohio-first/cof",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Ohio colleges and universities offering accredited STEM engineering degrees.",
-      "source_tier": "STATE_REGIONAL",
-      "source_tier_label": "\ud83c\udfdb\ufe0f STATE OF OHIO CAPEX",
-      "previous_winners": [
-        {
-          "winner": "Department of Mechanical & Aerospace Engineering",
-          "affiliation": "The Ohio State University",
-          "role": "Undergraduate Capstone Faculty Advisors"
-        },
-        {
-          "winner": "College of Engineering & Polymer Science",
-          "affiliation": "University of Akron",
-          "role": "Additive Manufacturing Lab Managers"
-        }
-      ],
-      "previous_recipient": {
-        "institution": "The Ohio State University (Department of Mechanical & Aerospace Engineering) & University of Akron",
-        "award_year": "2025",
-        "amount_or_hardware": "$100,000 - $500,000",
-        "use_case": "Directly subsidizes university student engineering teams with dedicated state STEM workforce funding."
-      },
-      "match_tier": "EXPANSION",
-      "match_tier_label": "\u26a1 Strategic Expansion",
-      "current_asset": "College of Engineering undergraduate student engineering capstone teams",
-      "future_capability": "Subsidizes student engineering capstone hardware, consumable supplies, and hands-on build lab materials.",
-      "incumbency_basis": "Ohio Department of Higher Education STEM co-funding"
     },
     {
       "id": "osu-erik-accelerator-awards-energy-materials",

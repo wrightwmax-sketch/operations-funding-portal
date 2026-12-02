@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-11-30 18:35 UTC",
+  "last_updated": "2026-12-02 01:28 UTC",
   "total_addressable": "$116,239,500",
   "capex_tooling_offset": "$103,434,500",
   "count": 109,
   "validation_summary": {
-    "total_scanned": 114,
+    "total_scanned": 113,
     "passed_checks": 109,
-    "rejected_invalid": 5
+    "rejected_invalid": 4
   },
   "tier_breakdown": {
     "federal": 63,
@@ -16,9 +16,9 @@
     "corporate_and_foundations": 42
   },
   "match_tier_breakdown": {
-    "incumbent": 33,
+    "incumbent": 34,
     "expansion": 32,
-    "frontier": 44
+    "frontier": 43
   },
   "grants": [
     {
@@ -300,6 +300,46 @@
       "current_asset": "56,000 sq ft West Campus Testing Hall & OSU College of Engineering shared instrumentation facilities",
       "future_capability": "Acquires multi-user 5-axis CNC machining centers, high-voltage battery test cyclers, and chassis dynamometer upgrades.",
       "incumbency_basis": "OSU College of Engineering NSF Major Research Instrumentation (MRI) award track record"
+    },
+    {
+      "id": "fed-dod-durip-hardware",
+      "agency": "DEPT OF DEFENSE (ONR / AFOSR / ARO)",
+      "category": "CAPEX",
+      "title": "Defense University Research Instrumentation Program (DURIP) \u2014 Lab Hardware & Testbeds",
+      "ceiling": "$50,000 - $1,500,000",
+      "deadline": "Annual Cycle",
+      "score": "99% Fit",
+      "synopsis": "Funds university procurement of state-of-the-art research equipment to support defense-relevant engineering, including autonomous ground/air vehicles, propulsion testing, composite fabrication, and ruggedized electronics.",
+      "pitch": "Ideal 100% equipment grant (zero facilities overhead) to outfit Engineering labs with high-frequency data acquisition, structural load frames, and autonomous sensor suites.",
+      "url": "https://www.onr.navy.mil/education-outreach/sponsored-research/university-research-initiatives/durip",
+      "applicant_type": "COLLEGE_INSTITUTIONAL",
+      "applicant_label": "College / University (Institutional)",
+      "eligibility": "Accredited Universities conducting defense-relevant engineering and instrumentation research.",
+      "source_tier": "FEDERAL_AGENCY",
+      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
+      "previous_recipient": {
+        "institution": "The Ohio State University Aerospace/Automotive Labs & Virginia Tech",
+        "award_year": "2025",
+        "amount_or_hardware": "$680,000",
+        "use_case": "Purchased high-speed optical diagnostics, composite curing equipment, and autonomous vehicle testbed hardware."
+      },
+      "previous_winners": [
+        {
+          "winner": "Aerospace & Automotive Research Laboratories",
+          "affiliation": "The Ohio State University",
+          "role": "Defense Instrumentation Principal Investigators"
+        },
+        {
+          "winner": "Uncrewed Systems & Propulsion Diagnostics Lab",
+          "affiliation": "Virginia Tech",
+          "role": "Aerospace & Ocean Engineering Faculty"
+        }
+      ],
+      "match_tier": "INCUMBENT",
+      "match_tier_label": "\ud83c\udfaf Proven Incumbent",
+      "current_asset": "56,000 sq ft West Campus Testing Hall (Heavy-duty AC chassis dynos, high-speed DAQ racks)",
+      "future_capability": "100% DoD-funded multi-user precision instrumentation, multi-axis dynamic test rigs, and optical metrology.",
+      "incumbency_basis": "DOD AFOSR / ONR DURIP institutional instrumentation track record"
     },
     {
       "id": "fed-doe-vto-mobility",
@@ -602,46 +642,6 @@
         "award_year": "2025",
         "amount_or_hardware": "$150,000 - $750,000",
         "use_case": "Direct federal institutional CapEx and workforce training hardware allocation."
-      },
-      "previous_winners": [
-        {
-          "winner": "College of Automotive & Mobility Research Laboratories Laboratories",
-          "affiliation": "The Ohio State University",
-          "role": "Senior Engineering Faculty & Facility Managers"
-        },
-        {
-          "winner": "Advanced Technology Development Center",
-          "affiliation": "Purdue University",
-          "role": "Collegiate Research Laboratory Directors"
-        }
-      ],
-      "match_tier": "FRONTIER",
-      "match_tier_label": "\ud83d\udd2d Frontier Moonshot",
-      "current_asset": "University research laboratories and engineering experimental facilities",
-      "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
-      "incumbency_basis": "Competitive federal research solicitation"
-    },
-    {
-      "id": "gov-363815",
-      "agency": "GOLDEN FIELD OFFICE",
-      "category": "CAPEX",
-      "title": "Accelerating Scale-up and Pre-piloting of Emerging Chemical Technologies (ASPECT)",
-      "ceiling": "$250,000 - $1,500,000",
-      "deadline": "12/01/2026",
-      "score": "76% Fit",
-      "synopsis": "Federal solicitation #DE-FOA-0003647 issued by Golden Field Office. Supports clean hydrogen production, water electrolysis, cryogenic/high-pressure H2 storage tanks, hydrogen combustion/fuel cell propulsion, and H2 sensors.",
-      "pitch": "Funds university hydrogen generation, storage, safety sensors, and fuel cell powertrain testbeds.",
-      "url": "https://www.grants.gov/search-results-detail/363815",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
-      "source_tier": "FEDERAL_AGENCY",
-      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
-      "previous_recipient": {
-        "institution": "The Ohio State University & University of Michigan",
-        "award_year": "2025",
-        "amount_or_hardware": "$450,000 - $1,200,000",
-        "use_case": "Funded EV powertrain dynamometer upgrades, high-voltage battery cyclers, and EcoCAR propulsion test cells."
       },
       "previous_winners": [
         {
@@ -1987,7 +1987,7 @@
       "category": "STUDENT",
       "title": "Foundational Research in Robotics (FRR)",
       "ceiling": "$250,000 - $1,500,000",
-      "deadline": "11/19/2076",
+      "deadline": "12/01/2076",
       "score": "76% Fit",
       "synopsis": "Federal solicitation #27-501 issued by U.S. National Science Foundation. Supports intelligent mobility, uncrewed systems prototyping, aerospace & automotive telemetry, chassis instrumentation, and student capstone testbeds.",
       "pitch": "Funds hands-on collegiate uncrewed platforms, autonomous mobility telemetry hardware, and structural testing cells.",

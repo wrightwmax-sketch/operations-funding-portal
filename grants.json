@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-02 01:28 UTC",
-  "total_addressable": "$116,239,500",
-  "capex_tooling_offset": "$103,434,500",
+  "last_updated": "2026-12-03 06:28 UTC",
+  "total_addressable": "$117,589,500",
+  "capex_tooling_offset": "$104,784,500",
   "count": 109,
   "validation_summary": {
-    "total_scanned": 113,
+    "total_scanned": 114,
     "passed_checks": 109,
-    "rejected_invalid": 4
+    "rejected_invalid": 5
   },
   "tier_breakdown": {
-    "federal": 63,
+    "federal": 64,
     "state_regional": 4,
     "academic_consortia": 10,
-    "private_foundations": 32,
-    "corporate_and_foundations": 42
+    "private_foundations": 31,
+    "corporate_and_foundations": 41
   },
   "match_tier_breakdown": {
-    "incumbent": 34,
-    "expansion": 32,
-    "frontier": 43
+    "incumbent": 35,
+    "expansion": 30,
+    "frontier": 44
   },
   "grants": [
     {
@@ -942,6 +942,46 @@
       "incumbency_basis": "Office of Naval Research long-range science & technology research"
     },
     {
+      "id": "gov-364330",
+      "agency": "ADVANCED RESEARCH PROJECTS AGENCY ENERGY",
+      "category": "CAPEX",
+      "title": "Frontier Advancement in Scalable Technologies for Energy Resilience (FASTER)",
+      "ceiling": "$250,000 - $1,500,000",
+      "deadline": "02/02/2027",
+      "score": "98% Fit",
+      "synopsis": "Federal solicitation #DE-FOA-0003642 issued by Advanced Research Projects Agency Energy. Supports electrochemical energy storage systems, grid-scale and vehicular battery packs, flow batteries, and hybrid supercapacitor-battery architectures.",
+      "pitch": "Underwrites high-power battery energy storage testbeds, bidirectional cyclers, and pack-level thermal management hardware.",
+      "url": "https://www.grants.gov/search-results-detail/364330",
+      "applicant_type": "COLLEGE_INSTITUTIONAL",
+      "applicant_label": "College / University (Institutional)",
+      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
+      "source_tier": "FEDERAL_AGENCY",
+      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
+      "previous_recipient": {
+        "institution": "The Ohio State University & University of Michigan",
+        "award_year": "2025",
+        "amount_or_hardware": "$450,000 - $1,200,000",
+        "use_case": "Funded EV powertrain dynamometer upgrades, high-voltage battery cyclers, and EcoCAR propulsion test cells."
+      },
+      "previous_winners": [
+        {
+          "winner": "High-Voltage Electrification & Propulsion Lab",
+          "affiliation": "The Ohio State University",
+          "role": "Automotive Research Scientists & Graduate Fellows"
+        },
+        {
+          "winner": "Clean Energy Research Institute",
+          "affiliation": "University of Wisconsin-Madison",
+          "role": "Powertrain Research Engineers"
+        }
+      ],
+      "match_tier": "INCUMBENT",
+      "match_tier_label": "\ud83c\udfaf Proven Incumbent",
+      "current_asset": "Electrification & Battery Testing Labs (EcoCAR EV platforms, battery cyclers, environmental chambers)",
+      "future_capability": "High-voltage 800V-1200V SiC/GaN inverter testbenches, thermal runaway enclosures, and cell validation racks.",
+      "incumbency_basis": "Multi-decade DOE EERE / Vehicle Technologies Office EcoCAR partnership"
+    },
+    {
       "id": "gov-361526",
       "agency": "OFFICE OF SCIENCE",
       "category": "CAPEX",
@@ -1147,7 +1187,7 @@
       "category": "CAPEX",
       "title": "UNITED STATES MILITARY ACADEMY Broad Agency Announcement",
       "ceiling": "$250,000 - $1,500,000",
-      "deadline": "03/31/2027",
+      "deadline": "03/31/2029",
       "score": "83% Fit",
       "synopsis": "National Science Foundation solicitation #W911NF-20-S-0008 (ATE Program). Funds advanced manufacturing technician education, multi-axis CNC machine tooling, CAD/CAM software licenses, and student hands-on machining curriculum. Supports fundamental and applied electrochemical engineering, electrocatalysis for hydrogen evolution and oxygen reduction, fuel cell membranes, and battery electrodes.",
       "pitch": "Underwrites university electrochemical testing stations, potentiostats, impedance spectroscopy, and membrane-electrode assembly rigs.",
@@ -1272,6 +1312,46 @@
       "synopsis": "Federal solicitation #26-519 issued by U.S. National Science Foundation. Supports heterogeneous and electrocatalysis for low-PGM hydrogen fuel cells, water splitting electrolyzers, and synthetic clean fuels.",
       "pitch": "Funds catalyst synthesis, operando spectroscopy, and rotating ring-disk electrode (RRDE) fuel cell screening equipment.",
       "url": "https://www.grants.gov/search-results-detail/363617",
+      "applicant_type": "COLLEGE_INSTITUTIONAL",
+      "applicant_label": "College / University (Institutional)",
+      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
+      "source_tier": "FEDERAL_AGENCY",
+      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
+      "previous_recipient": {
+        "institution": "Purdue University & Georgia Institute of Technology",
+        "award_year": "2025",
+        "amount_or_hardware": "$300,000 - $600,000",
+        "use_case": "Funded multi-team student engineering project lab tooling, CNC workholding, and makerspace safety infrastructure."
+      },
+      "previous_winners": [
+        {
+          "winner": "Center for Electron Microscopy and Analysis (CEMAS)",
+          "affiliation": "The Ohio State University",
+          "role": "Facility Directors & Senior Research Scientists"
+        },
+        {
+          "winner": "Nanotechnology User Facility",
+          "affiliation": "Georgia Institute of Technology",
+          "role": "Research Infrastructure Principal Investigators"
+        }
+      ],
+      "match_tier": "FRONTIER",
+      "match_tier_label": "\ud83d\udd2d Frontier Moonshot",
+      "current_asset": "University research laboratories and engineering experimental facilities",
+      "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
+      "incumbency_basis": "Competitive federal research solicitation"
+    },
+    {
+      "id": "gov-363616",
+      "agency": "U.S. NATIONAL SCIENCE FOUNDATION",
+      "category": "CAPEX",
+      "title": "Engineering (ENG): Chemical, Bioengineering, Energy, and Transport Systems (CBET)",
+      "ceiling": "$250,000 - $1,500,000",
+      "deadline": "10/05/2076",
+      "score": "76% Fit",
+      "synopsis": "Federal solicitation #26-518 issued by U.S. National Science Foundation. Supports clean hydrogen aviation propulsion, sustainable alternative fuels, fuel cell auxiliary power units (APUs), and zero-emission transport.",
+      "pitch": "Backs alternative fuel, hydrogen, and hybrid-electric propulsion testbeds for aerospace and ground mobility laboratories.",
+      "url": "https://www.grants.gov/search-results-detail/363616",
       "applicant_type": "COLLEGE_INSTITUTIONAL",
       "applicant_label": "College / University (Institutional)",
       "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
@@ -1500,46 +1580,6 @@
       "current_asset": "University research laboratories and engineering experimental facilities",
       "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
       "incumbency_basis": "Competitive federal research solicitation"
-    },
-    {
-      "id": "gov-39841",
-      "agency": "FAA-COE-JAMS",
-      "category": "MACHINING",
-      "title": "Joint Center of Excellence for Advanced Materials Research",
-      "ceiling": "$250,000 - $1,500,000",
-      "deadline": "Rolling Cycle",
-      "score": "84% Fit",
-      "synopsis": "Federal solicitation #FAA-COE-JAMS issued by FAA-COE-JAMS. Supports advanced manufacturing machine tooling, CNC machining workholding, metrology, and technician workforce training.",
-      "pitch": "Underwrites advanced manufacturing curriculum, CAM/CNC machine tooling, and technician trainer stations.",
-      "url": "https://www.grants.gov/search-results-detail/39841",
-      "applicant_type": "COLLEGE_LAB_DIRECTOR",
-      "applicant_label": "Lab Directors & Staff",
-      "eligibility": "University Machine Shop Directors, Engineering Lab Managers & Technical PIs",
-      "source_tier": "FEDERAL_AGENCY",
-      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
-      "previous_recipient": {
-        "institution": "Big Ten / R1 Engineering Consortium Peers (Purdue, UMich, Penn State)",
-        "award_year": "2025",
-        "amount_or_hardware": "$150,000 - $750,000",
-        "use_case": "Direct federal institutional CapEx and workforce training hardware allocation."
-      },
-      "previous_winners": [
-        {
-          "winner": "Student Machine Shop & Manufacturing Lab",
-          "affiliation": "The Ohio State University",
-          "role": "Machine Shop Director & Student Machinists"
-        },
-        {
-          "winner": "Polytechnic Manufacturing Institute",
-          "affiliation": "Purdue University",
-          "role": "CNC Machining Instructors"
-        }
-      ],
-      "match_tier": "EXPANSION",
-      "match_tier_label": "\u26a1 Strategic Expansion",
-      "current_asset": "Materials fatigue testing actuators and composite vacuum bagging equipment",
-      "future_capability": "High-speed aerospace composite characterization, structural fatigue test rigs, and uncrewed flight telemetry.",
-      "incumbency_basis": "Federal Aviation Administration university aeronautics research alignment"
     },
     {
       "id": "gov-351947",
@@ -3774,46 +3814,6 @@
         "award_year": "2025",
         "amount_or_hardware": "$25,000 - $100,000",
         "use_case": "Direct CyberGrants login and submission portal to request Ohio utility foundation funding for battery testing and grid electrification labs."
-      },
-      "match_tier": "EXPANSION",
-      "match_tier_label": "\u26a1 Strategic Expansion",
-      "current_asset": "Grid-Tied Battery Energy Storage Testbed & Clean Hydrogen Microgrid Emulator",
-      "future_capability": "Second-life EV battery grid storage racks, hydrogen fuel cell backup power integration, and student clean energy capstones.",
-      "incumbency_basis": "Regional utility foundation clean energy & battery storage university partnership"
-    },
-    {
-      "id": "dominion-energy-foundation-clean-hydrogen",
-      "agency": "DOMINION ENERGY CHARITABLE FOUNDATION",
-      "category": "CAPEX",
-      "title": "Dominion Energy Charitable Foundation (Ohio) Higher Ed Clean Hydrogen & Battery Grants",
-      "ceiling": "$25,000 - $150,000",
-      "deadline": "Annual Cycle",
-      "score": "96% Fit",
-      "synopsis": "Direct Dominion Energy Charitable Foundation CyberGrants application portal funding higher education STEM programs, clean hydrogen blending/storage research, battery energy storage labs, and environmental engineering.",
-      "pitch": "Direct CyberGrants application portal where university PIs and lab directors submit proposals for hydrogen and battery education/research grants.",
-      "url": "https://www.dominionenergy.com/about/our-company/charitable-foundation",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Accredited Higher Education Institutions in Ohio and Dominion Energy service states.",
-      "source_tier": "PRIVATE_FOUNDATION",
-      "source_tier_label": "\ud83c\udfe2 CORPORATE / OEM DONOR",
-      "previous_winners": [
-        {
-          "winner": "Clean Hydrogen & Electrochemical Propulsion Group",
-          "affiliation": "The Ohio State University",
-          "role": "Hydrogen Storage & Fuel Cell Engineering PIs"
-        },
-        {
-          "winner": "Virginia Clean Energy & Hydrogen Consortium",
-          "affiliation": "Virginia Tech",
-          "role": "Renewable Hydrogen & Battery Testbed Directors"
-        }
-      ],
-      "previous_recipient": {
-        "institution": "The Ohio State University (Clean Hydrogen & Electrochemical Propulsion Group) & Virginia Tech",
-        "award_year": "2025",
-        "amount_or_hardware": "$25,000 - $150,000",
-        "use_case": "Direct CyberGrants application portal where university PIs and lab directors submit proposals for hydrogen and battery education/research grants."
       },
       "match_tier": "EXPANSION",
       "match_tier_label": "\u26a1 Strategic Expansion",

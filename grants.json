@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04 14:27 UTC",
+  "last_updated": "2026-12-05 15:18 UTC",
   "total_addressable": "$119,239,500",
   "capex_tooling_offset": "$106,434,500",
   "count": 111,
@@ -902,46 +902,6 @@
       "incumbency_basis": "Competitive federal research solicitation"
     },
     {
-      "id": "gov-363906",
-      "agency": "OFFICE OF NAVAL RESEARCH",
-      "category": "CAPEX",
-      "title": "Fiscal Year (FY) 2027 Department of War Multidisciplinary Research Program of the University Research Initiative (MURI)",
-      "ceiling": "$250,000 - $1,500,000",
-      "deadline": "04/09/2027",
-      "score": "82% Fit",
-      "synopsis": "Federal solicitation #N0001426SF002 issued by Office of Naval Research. Supports next-generation lithium-ion, solid-state, and sodium-ion battery cells, high-voltage battery cyclers, thermal runaway containment, and EV energy storage.",
-      "pitch": "Funds advanced battery cell prototyping, multi-channel cycler racks, abuse testing chambers, and solid-state electrolyte research.",
-      "url": "https://www.grants.gov/search-results-detail/363906",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
-      "source_tier": "FEDERAL_AGENCY",
-      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
-      "previous_recipient": {
-        "institution": "Virginia Tech & University of Michigan Aerospace/Auto Labs",
-        "award_year": "2025",
-        "amount_or_hardware": "$250,000 - $850,000",
-        "use_case": "Acquired composite fabrication tooling, telemetry DAQ rigs, and uncrewed flight/ground vehicle test equipment."
-      },
-      "previous_winners": [
-        {
-          "winner": "College of Automotive & Mobility Research Laboratories Laboratories",
-          "affiliation": "The Ohio State University",
-          "role": "Senior Engineering Faculty & Facility Managers"
-        },
-        {
-          "winner": "Advanced Technology Development Center",
-          "affiliation": "Purdue University",
-          "role": "Collegiate Research Laboratory Directors"
-        }
-      ],
-      "match_tier": "EXPANSION",
-      "match_tier_label": "\u26a1 Strategic Expansion",
-      "current_asset": "High-power electrical test equipment, dynamometers, and power electronics benches",
-      "future_capability": "Naval power distribution research, maritime composite structures, and telemetry test fixtures.",
-      "incumbency_basis": "Office of Naval Research long-range science & technology research"
-    },
-    {
       "id": "gov-364330",
       "agency": "ADVANCED RESEARCH PROJECTS AGENCY ENERGY",
       "category": "CAPEX",
@@ -1020,6 +980,46 @@
       "current_asset": "University research laboratories and engineering experimental facilities",
       "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
       "incumbency_basis": "Competitive federal research solicitation"
+    },
+    {
+      "id": "gov-363906",
+      "agency": "OFFICE OF NAVAL RESEARCH",
+      "category": "CAPEX",
+      "title": "Fiscal Year (FY) 2027 Department of War Multidisciplinary Research Program of the University Research Initiative (MURI)",
+      "ceiling": "$250,000 - $1,500,000",
+      "deadline": "04/09/2027",
+      "score": "82% Fit",
+      "synopsis": "Federal solicitation #N0001426SF002 issued by Office of Naval Research. Supports fundamental and applied electrochemical engineering, electrocatalysis for hydrogen evolution and oxygen reduction, fuel cell membranes, and battery electrodes.",
+      "pitch": "Underwrites university electrochemical testing stations, potentiostats, impedance spectroscopy, and membrane-electrode assembly rigs.",
+      "url": "https://www.grants.gov/search-results-detail/363906",
+      "applicant_type": "COLLEGE_INSTITUTIONAL",
+      "applicant_label": "College / University (Institutional)",
+      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
+      "source_tier": "FEDERAL_AGENCY",
+      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
+      "previous_recipient": {
+        "institution": "Virginia Tech & University of Michigan Aerospace/Auto Labs",
+        "award_year": "2025",
+        "amount_or_hardware": "$250,000 - $850,000",
+        "use_case": "Acquired composite fabrication tooling, telemetry DAQ rigs, and uncrewed flight/ground vehicle test equipment."
+      },
+      "previous_winners": [
+        {
+          "winner": "College of Automotive & Mobility Research Laboratories Laboratories",
+          "affiliation": "The Ohio State University",
+          "role": "Senior Engineering Faculty & Facility Managers"
+        },
+        {
+          "winner": "Advanced Technology Development Center",
+          "affiliation": "Purdue University",
+          "role": "Collegiate Research Laboratory Directors"
+        }
+      ],
+      "match_tier": "EXPANSION",
+      "match_tier_label": "\u26a1 Strategic Expansion",
+      "current_asset": "High-power electrical test equipment, dynamometers, and power electronics benches",
+      "future_capability": "Naval power distribution research, maritime composite structures, and telemetry test fixtures.",
+      "incumbency_basis": "Office of Naval Research long-range science & technology research"
     },
     {
       "id": "gov-363899",

@@ -1,22 +1,22 @@
 {
-  "last_updated": "2026-12-07 18:40 UTC",
-  "total_addressable": "$119,239,500",
-  "capex_tooling_offset": "$106,434,500",
-  "count": 111,
+  "last_updated": "2026-12-08 17:47 UTC",
+  "total_addressable": "$117,739,500",
+  "capex_tooling_offset": "$104,934,500",
+  "count": 110,
   "validation_summary": {
     "total_scanned": 115,
-    "passed_checks": 111,
-    "rejected_invalid": 4
+    "passed_checks": 110,
+    "rejected_invalid": 5
   },
   "tier_breakdown": {
-    "federal": 65,
+    "federal": 64,
     "state_regional": 4,
     "academic_consortia": 10,
     "private_foundations": 32,
     "corporate_and_foundations": 42
   },
   "match_tier_breakdown": {
-    "incumbent": 35,
+    "incumbent": 34,
     "expansion": 31,
     "frontier": 45
   },
@@ -300,46 +300,6 @@
       "current_asset": "56,000 sq ft West Campus Testing Hall & OSU College of Engineering shared instrumentation facilities",
       "future_capability": "Acquires multi-user 5-axis CNC machining centers, high-voltage battery test cyclers, and chassis dynamometer upgrades.",
       "incumbency_basis": "OSU College of Engineering NSF Major Research Instrumentation (MRI) award track record"
-    },
-    {
-      "id": "fed-dod-durip-hardware",
-      "agency": "DEPT OF DEFENSE (ONR / AFOSR / ARO)",
-      "category": "CAPEX",
-      "title": "Defense University Research Instrumentation Program (DURIP) \u2014 Lab Hardware & Testbeds",
-      "ceiling": "$50,000 - $1,500,000",
-      "deadline": "Annual Cycle",
-      "score": "99% Fit",
-      "synopsis": "Funds university procurement of state-of-the-art research equipment to support defense-relevant engineering, including autonomous ground/air vehicles, propulsion testing, composite fabrication, and ruggedized electronics.",
-      "pitch": "Ideal 100% equipment grant (zero facilities overhead) to outfit Engineering labs with high-frequency data acquisition, structural load frames, and autonomous sensor suites.",
-      "url": "https://www.onr.navy.mil/education-outreach/sponsored-research/university-research-initiatives/durip",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Accredited Universities conducting defense-relevant engineering and instrumentation research.",
-      "source_tier": "FEDERAL_AGENCY",
-      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
-      "previous_recipient": {
-        "institution": "The Ohio State University Aerospace/Automotive Labs & Virginia Tech",
-        "award_year": "2025",
-        "amount_or_hardware": "$680,000",
-        "use_case": "Purchased high-speed optical diagnostics, composite curing equipment, and autonomous vehicle testbed hardware."
-      },
-      "previous_winners": [
-        {
-          "winner": "Aerospace & Automotive Research Laboratories",
-          "affiliation": "The Ohio State University",
-          "role": "Defense Instrumentation Principal Investigators"
-        },
-        {
-          "winner": "Uncrewed Systems & Propulsion Diagnostics Lab",
-          "affiliation": "Virginia Tech",
-          "role": "Aerospace & Ocean Engineering Faculty"
-        }
-      ],
-      "match_tier": "INCUMBENT",
-      "match_tier_label": "\ud83c\udfaf Proven Incumbent",
-      "current_asset": "56,000 sq ft West Campus Testing Hall (Heavy-duty AC chassis dynos, high-speed DAQ racks)",
-      "future_capability": "100% DoD-funded multi-user precision instrumentation, multi-axis dynamic test rigs, and optical metrology.",
-      "incumbency_basis": "DOD AFOSR / ONR DURIP institutional instrumentation track record"
     },
     {
       "id": "fed-doe-vto-mobility",

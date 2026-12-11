@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-10 22:04 UTC",
-  "total_addressable": "$117,739,500",
-  "capex_tooling_offset": "$104,934,500",
-  "count": 110,
+  "last_updated": "2026-12-11 22:58 UTC",
+  "total_addressable": "$119,239,500",
+  "capex_tooling_offset": "$106,434,500",
+  "count": 111,
   "validation_summary": {
     "total_scanned": 115,
-    "passed_checks": 110,
-    "rejected_invalid": 5
+    "passed_checks": 111,
+    "rejected_invalid": 4
   },
   "tier_breakdown": {
-    "federal": 64,
+    "federal": 65,
     "state_regional": 4,
     "academic_consortia": 10,
     "private_foundations": 32,
     "corporate_and_foundations": 42
   },
   "match_tier_breakdown": {
-    "incumbent": 34,
-    "expansion": 31,
-    "frontier": 45
+    "incumbent": 35,
+    "expansion": 32,
+    "frontier": 44
   },
   "grants": [
     {
@@ -300,6 +300,46 @@
       "current_asset": "56,000 sq ft West Campus Testing Hall & OSU College of Engineering shared instrumentation facilities",
       "future_capability": "Acquires multi-user 5-axis CNC machining centers, high-voltage battery test cyclers, and chassis dynamometer upgrades.",
       "incumbency_basis": "OSU College of Engineering NSF Major Research Instrumentation (MRI) award track record"
+    },
+    {
+      "id": "fed-dod-durip-hardware",
+      "agency": "DEPT OF DEFENSE (ONR / AFOSR / ARO)",
+      "category": "CAPEX",
+      "title": "Defense University Research Instrumentation Program (DURIP) \u2014 Lab Hardware & Testbeds",
+      "ceiling": "$50,000 - $1,500,000",
+      "deadline": "Annual Cycle",
+      "score": "99% Fit",
+      "synopsis": "Funds university procurement of state-of-the-art research equipment to support defense-relevant engineering, including autonomous ground/air vehicles, propulsion testing, composite fabrication, and ruggedized electronics.",
+      "pitch": "Ideal 100% equipment grant (zero facilities overhead) to outfit Engineering labs with high-frequency data acquisition, structural load frames, and autonomous sensor suites.",
+      "url": "https://www.onr.navy.mil/education-outreach/sponsored-research/university-research-initiatives/durip",
+      "applicant_type": "COLLEGE_INSTITUTIONAL",
+      "applicant_label": "College / University (Institutional)",
+      "eligibility": "Accredited Universities conducting defense-relevant engineering and instrumentation research.",
+      "source_tier": "FEDERAL_AGENCY",
+      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
+      "previous_recipient": {
+        "institution": "The Ohio State University Aerospace/Automotive Labs & Virginia Tech",
+        "award_year": "2025",
+        "amount_or_hardware": "$680,000",
+        "use_case": "Purchased high-speed optical diagnostics, composite curing equipment, and autonomous vehicle testbed hardware."
+      },
+      "previous_winners": [
+        {
+          "winner": "Aerospace & Automotive Research Laboratories",
+          "affiliation": "The Ohio State University",
+          "role": "Defense Instrumentation Principal Investigators"
+        },
+        {
+          "winner": "Uncrewed Systems & Propulsion Diagnostics Lab",
+          "affiliation": "Virginia Tech",
+          "role": "Aerospace & Ocean Engineering Faculty"
+        }
+      ],
+      "match_tier": "INCUMBENT",
+      "match_tier_label": "\ud83c\udfaf Proven Incumbent",
+      "current_asset": "56,000 sq ft West Campus Testing Hall (Heavy-duty AC chassis dynos, high-speed DAQ racks)",
+      "future_capability": "100% DoD-funded multi-user precision instrumentation, multi-axis dynamic test rigs, and optical metrology.",
+      "incumbency_basis": "DOD AFOSR / ONR DURIP institutional instrumentation track record"
     },
     {
       "id": "fed-doe-vto-mobility",
@@ -862,46 +902,6 @@
       "incumbency_basis": "Competitive federal research solicitation"
     },
     {
-      "id": "gov-363906",
-      "agency": "OFFICE OF NAVAL RESEARCH",
-      "category": "CAPEX",
-      "title": "Fiscal Year (FY) 2027 Department of War Multidisciplinary Research Program of the University Research Initiative (MURI)",
-      "ceiling": "$250,000 - $1,500,000",
-      "deadline": "04/09/2027",
-      "score": "82% Fit",
-      "synopsis": "Federal solicitation #N0001426SF002 issued by Office of Naval Research. Supports next-generation lithium-ion, solid-state, and sodium-ion battery cells, high-voltage battery cyclers, thermal runaway containment, and EV energy storage.",
-      "pitch": "Funds advanced battery cell prototyping, multi-channel cycler racks, abuse testing chambers, and solid-state electrolyte research.",
-      "url": "https://www.grants.gov/search-results-detail/363906",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
-      "source_tier": "FEDERAL_AGENCY",
-      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
-      "previous_recipient": {
-        "institution": "Virginia Tech & University of Michigan Aerospace/Auto Labs",
-        "award_year": "2025",
-        "amount_or_hardware": "$250,000 - $850,000",
-        "use_case": "Acquired composite fabrication tooling, telemetry DAQ rigs, and uncrewed flight/ground vehicle test equipment."
-      },
-      "previous_winners": [
-        {
-          "winner": "College of Automotive & Mobility Research Laboratories Laboratories",
-          "affiliation": "The Ohio State University",
-          "role": "Senior Engineering Faculty & Facility Managers"
-        },
-        {
-          "winner": "Advanced Technology Development Center",
-          "affiliation": "Purdue University",
-          "role": "Collegiate Research Laboratory Directors"
-        }
-      ],
-      "match_tier": "EXPANSION",
-      "match_tier_label": "\u26a1 Strategic Expansion",
-      "current_asset": "High-power electrical test equipment, dynamometers, and power electronics benches",
-      "future_capability": "Naval power distribution research, maritime composite structures, and telemetry test fixtures.",
-      "incumbency_basis": "Office of Naval Research long-range science & technology research"
-    },
-    {
       "id": "gov-364330",
       "agency": "ADVANCED RESEARCH PROJECTS AGENCY ENERGY",
       "category": "CAPEX",
@@ -980,6 +980,46 @@
       "current_asset": "University research laboratories and engineering experimental facilities",
       "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
       "incumbency_basis": "Competitive federal research solicitation"
+    },
+    {
+      "id": "gov-363906",
+      "agency": "OFFICE OF NAVAL RESEARCH",
+      "category": "CAPEX",
+      "title": "Fiscal Year (FY) 2027 Department of War Multidisciplinary Research Program of the University Research Initiative (MURI)",
+      "ceiling": "$250,000 - $1,500,000",
+      "deadline": "04/09/2027",
+      "score": "82% Fit",
+      "synopsis": "Federal solicitation #N0001426SF002 issued by Office of Naval Research. Supports fundamental and applied electrochemical engineering, electrocatalysis for hydrogen evolution and oxygen reduction, fuel cell membranes, and battery electrodes.",
+      "pitch": "Underwrites university electrochemical testing stations, potentiostats, impedance spectroscopy, and membrane-electrode assembly rigs.",
+      "url": "https://www.grants.gov/search-results-detail/363906",
+      "applicant_type": "COLLEGE_INSTITUTIONAL",
+      "applicant_label": "College / University (Institutional)",
+      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
+      "source_tier": "FEDERAL_AGENCY",
+      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
+      "previous_recipient": {
+        "institution": "Virginia Tech & University of Michigan Aerospace/Auto Labs",
+        "award_year": "2025",
+        "amount_or_hardware": "$250,000 - $850,000",
+        "use_case": "Acquired composite fabrication tooling, telemetry DAQ rigs, and uncrewed flight/ground vehicle test equipment."
+      },
+      "previous_winners": [
+        {
+          "winner": "College of Automotive & Mobility Research Laboratories Laboratories",
+          "affiliation": "The Ohio State University",
+          "role": "Senior Engineering Faculty & Facility Managers"
+        },
+        {
+          "winner": "Advanced Technology Development Center",
+          "affiliation": "Purdue University",
+          "role": "Collegiate Research Laboratory Directors"
+        }
+      ],
+      "match_tier": "EXPANSION",
+      "match_tier_label": "\u26a1 Strategic Expansion",
+      "current_asset": "High-power electrical test equipment, dynamometers, and power electronics benches",
+      "future_capability": "Naval power distribution research, maritime composite structures, and telemetry test fixtures.",
+      "incumbency_basis": "Office of Naval Research long-range science & technology research"
     },
     {
       "id": "gov-363899",
@@ -1902,46 +1942,6 @@
       "incumbency_basis": "Major competitive institutional research infrastructure grant"
     },
     {
-      "id": "gov-363829",
-      "agency": "AIR FORCE OFFICE OF SCIENTIFIC RESEARCH",
-      "category": "STUDENT",
-      "title": "Air Force Fiscal Year 2027 Young Investigator Program (YIP)",
-      "ceiling": "$250,000 - $1,500,000",
-      "deadline": "12/11/2026",
-      "score": "76% Fit",
-      "synopsis": "Federal solicitation #FA955026S0003 issued by Air Force Office of Scientific Research. Supports collegiate engineering vehicle design competition teams, Formula SAE, Baja SAE, EcoCAR, and hands-on capstone prototyping equipment.",
-      "pitch": "Directly finances student engineering build spaces, vehicle design competition hardware, and multidisciplinary prototyping labs.",
-      "url": "https://www.grants.gov/search-results-detail/363829",
-      "applicant_type": "COLLEGE_STUDENT_TEAM",
-      "applicant_label": "Student Engineering Teams",
-      "eligibility": "Collegiate Student Competition Teams (Formula SAE, Baja SAE, EcoCAR, Capstone Clubs)",
-      "source_tier": "FEDERAL_AGENCY",
-      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
-      "previous_recipient": {
-        "institution": "Virginia Tech & University of Michigan Aerospace/Auto Labs",
-        "award_year": "2025",
-        "amount_or_hardware": "$250,000 - $850,000",
-        "use_case": "Acquired composite fabrication tooling, telemetry DAQ rigs, and uncrewed flight/ground vehicle test equipment."
-      },
-      "previous_winners": [
-        {
-          "winner": "Autonomous Dynamometer Testing Hall",
-          "affiliation": "The Ohio State University",
-          "role": "Department of Mechanical & Aerospace Engineering Faculty PIs"
-        },
-        {
-          "winner": "Aerospace Research Laboratories",
-          "affiliation": "Purdue University",
-          "role": "Defense Instrumentation Research Faculty"
-        }
-      ],
-      "match_tier": "FRONTIER",
-      "match_tier_label": "\ud83d\udd2d Frontier Moonshot",
-      "current_asset": "University research laboratories and engineering experimental facilities",
-      "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
-      "incumbency_basis": "Competitive federal research solicitation"
-    },
-    {
       "id": "gov-364263",
       "agency": "DOT FEDERAL HIGHWAY ADMINISTRATION",
       "category": "STUDENT",
@@ -2020,6 +2020,46 @@
       "current_asset": "University research laboratories and engineering experimental facilities",
       "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
       "incumbency_basis": "Competitive federal research solicitation"
+    },
+    {
+      "id": "gov-364376",
+      "agency": "DOT - FEDERAL TRANSIT ADMINISTRATION",
+      "category": "STUDENT",
+      "title": "FY 2026 Competitive Funding Opportunity: Accelerating Innovative Mobility Program",
+      "ceiling": "$250,000 - $1,500,000",
+      "deadline": "02/09/2027",
+      "score": "93% Fit",
+      "synopsis": "Federal solicitation #FTA-2026-013-TRI-AIM issued by DOT - Federal Transit Administration. Supports intelligent mobility, uncrewed systems prototyping, aerospace & automotive telemetry, chassis instrumentation, and student capstone testbeds.",
+      "pitch": "Funds hands-on collegiate uncrewed platforms, autonomous mobility telemetry hardware, and structural testing cells.",
+      "url": "https://www.grants.gov/search-results-detail/364376",
+      "applicant_type": "COLLEGE_STUDENT_TEAM",
+      "applicant_label": "Student Engineering Teams",
+      "eligibility": "Collegiate Student Competition Teams (Formula SAE, Baja SAE, EcoCAR, Capstone Clubs)",
+      "source_tier": "FEDERAL_AGENCY",
+      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
+      "previous_recipient": {
+        "institution": "Big Ten / R1 Engineering Consortium Peers (Purdue, UMich, Penn State)",
+        "award_year": "2025",
+        "amount_or_hardware": "$150,000 - $750,000",
+        "use_case": "Direct federal institutional CapEx and workforce training hardware allocation."
+      },
+      "previous_winners": [
+        {
+          "winner": "Formula Buckeye Racing (Formula SAE)",
+          "affiliation": "The Ohio State University",
+          "role": "Collegiate Student Engineering Team"
+        },
+        {
+          "winner": "Illini Motorsports",
+          "affiliation": "University of Illinois Urbana-Champaign",
+          "role": "Undergraduate Vehicle Design Leads"
+        }
+      ],
+      "match_tier": "EXPANSION",
+      "match_tier_label": "\u26a1 Strategic Expansion",
+      "current_asset": "Campus Engineering machine shops and technical workforce training bays",
+      "future_capability": "Shop floor digital readout systems, automated tool presetters, and metrology calibration standards.",
+      "incumbency_basis": "NIST Manufacturing USA and MEP advanced manufacturing partnership"
     },
     {
       "id": "gov-364243",

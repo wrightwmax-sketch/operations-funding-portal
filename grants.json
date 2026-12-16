@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 01:59 UTC",
+  "last_updated": "2026-12-16 16:48 UTC",
   "total_addressable": "$119,239,500",
   "capex_tooling_offset": "$106,434,500",
   "count": 111,
@@ -1227,7 +1227,7 @@
       "category": "CAPEX",
       "title": "The Genesis Mission:  Transforming Science and Energy with AI",
       "ceiling": "$250,000 - $1,500,000",
-      "deadline": "12/17/2026",
+      "deadline": "09/30/2027",
       "score": "76% Fit",
       "synopsis": "Federal solicitation #DE-FOA-0003612 issued by Office of Science. Supports fundamental and applied electrochemical engineering, electrocatalysis for hydrogen evolution and oxygen reduction, fuel cell membranes, and battery electrodes.",
       "pitch": "Underwrites university electrochemical testing stations, potentiostats, impedance spectroscopy, and membrane-electrode assembly rigs.",

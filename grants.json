@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-16 16:48 UTC",
+  "last_updated": "2026-12-17 12:32 UTC",
   "total_addressable": "$119,239,500",
   "capex_tooling_offset": "$106,434,500",
   "count": 111,
   "validation_summary": {
-    "total_scanned": 115,
+    "total_scanned": 114,
     "passed_checks": 111,
-    "rejected_invalid": 4
+    "rejected_invalid": 3
   },
   "tier_breakdown": {
     "federal": 65,

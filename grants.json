@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-17 12:32 UTC",
-  "total_addressable": "$119,239,500",
-  "capex_tooling_offset": "$106,434,500",
-  "count": 111,
+  "last_updated": "2026-12-18 12:07 UTC",
+  "total_addressable": "$119,089,500",
+  "capex_tooling_offset": "$106,284,500",
+  "count": 110,
   "validation_summary": {
     "total_scanned": 114,
-    "passed_checks": 111,
-    "rejected_invalid": 3
+    "passed_checks": 110,
+    "rejected_invalid": 4
   },
   "tier_breakdown": {
     "federal": 65,
     "state_regional": 4,
     "academic_consortia": 10,
-    "private_foundations": 32,
-    "corporate_and_foundations": 42
+    "private_foundations": 31,
+    "corporate_and_foundations": 41
   },
   "match_tier_breakdown": {
     "incumbent": 37,
-    "expansion": 32,
+    "expansion": 31,
     "frontier": 42
   },
   "grants": [
@@ -973,6 +973,46 @@
           "winner": "Aerospace Research Laboratories",
           "affiliation": "Purdue University",
           "role": "Defense Instrumentation Research Faculty"
+        }
+      ],
+      "match_tier": "FRONTIER",
+      "match_tier_label": "\ud83d\udd2d Frontier Moonshot",
+      "current_asset": "University research laboratories and engineering experimental facilities",
+      "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
+      "incumbency_basis": "Competitive federal research solicitation"
+    },
+    {
+      "id": "gov-364440",
+      "agency": "U.S. NATIONAL SCIENCE FOUNDATION",
+      "category": "CAPEX",
+      "title": "Fire Science Innovations through Research and Education (FIRE)",
+      "ceiling": "$250,000 - $1,500,000",
+      "deadline": "Rolling Cycle",
+      "score": "76% Fit",
+      "synopsis": "Federal solicitation #PD-25-345Y issued by U.S. National Science Foundation. Supports electrochemical energy storage systems, grid-scale and vehicular battery packs, flow batteries, and hybrid supercapacitor-battery architectures.",
+      "pitch": "Underwrites high-power battery energy storage testbeds, bidirectional cyclers, and pack-level thermal management hardware.",
+      "url": "https://www.grants.gov/search-results-detail/364440",
+      "applicant_type": "COLLEGE_INSTITUTIONAL",
+      "applicant_label": "College / University (Institutional)",
+      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
+      "source_tier": "FEDERAL_AGENCY",
+      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
+      "previous_recipient": {
+        "institution": "Purdue University & Georgia Institute of Technology",
+        "award_year": "2025",
+        "amount_or_hardware": "$300,000 - $600,000",
+        "use_case": "Funded multi-team student engineering project lab tooling, CNC workholding, and makerspace safety infrastructure."
+      },
+      "previous_winners": [
+        {
+          "winner": "Center for Electron Microscopy and Analysis (CEMAS)",
+          "affiliation": "The Ohio State University",
+          "role": "Facility Directors & Senior Research Scientists"
+        },
+        {
+          "winner": "Nanotechnology User Facility",
+          "affiliation": "Georgia Institute of Technology",
+          "role": "Research Infrastructure Principal Investigators"
         }
       ],
       "match_tier": "FRONTIER",
@@ -2112,46 +2152,6 @@
       "synopsis": "Federal solicitation #14-579 issued by U.S. National Science Foundation. Supports higher education instrumentation, shared research equipment, multi-axis CNC machining, metrology, and propulsion diagnostics.",
       "pitch": "Enables multi-user research instrumentation and testing equipment acquisitions with zero departmental debt.",
       "url": "https://www.grants.gov/search-results-detail/358403",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
-      "source_tier": "FEDERAL_AGENCY",
-      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
-      "previous_recipient": {
-        "institution": "Purdue University & Georgia Institute of Technology",
-        "award_year": "2025",
-        "amount_or_hardware": "$300,000 - $600,000",
-        "use_case": "Funded multi-team student engineering project lab tooling, CNC workholding, and makerspace safety infrastructure."
-      },
-      "previous_winners": [
-        {
-          "winner": "Center for Electron Microscopy and Analysis (CEMAS)",
-          "affiliation": "The Ohio State University",
-          "role": "Facility Directors & Senior Research Scientists"
-        },
-        {
-          "winner": "Nanotechnology User Facility",
-          "affiliation": "Georgia Institute of Technology",
-          "role": "Research Infrastructure Principal Investigators"
-        }
-      ],
-      "match_tier": "FRONTIER",
-      "match_tier_label": "\ud83d\udd2d Frontier Moonshot",
-      "current_asset": "University research laboratories and engineering experimental facilities",
-      "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
-      "incumbency_basis": "Competitive federal research solicitation"
-    },
-    {
-      "id": "gov-275109",
-      "agency": "U.S. NATIONAL SCIENCE FOUNDATION",
-      "category": "CAPEX",
-      "title": "National Facilities",
-      "ceiling": "$250,000 - $1,500,000",
-      "deadline": "Rolling Cycle",
-      "score": "76% Fit",
-      "synopsis": "Federal solicitation #PD-05-1743 issued by U.S. National Science Foundation. Supports higher education instrumentation, shared research equipment, multi-axis CNC machining, metrology, and propulsion diagnostics.",
-      "pitch": "Enables multi-user research instrumentation and testing equipment acquisitions with zero departmental debt.",
-      "url": "https://www.grants.gov/search-results-detail/275109",
       "applicant_type": "COLLEGE_INSTITUTIONAL",
       "applicant_label": "College / University (Institutional)",
       "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
@@ -3854,46 +3854,6 @@
         "award_year": "2025",
         "amount_or_hardware": "$25,000 - $100,000",
         "use_case": "Direct CyberGrants login and submission portal to request Ohio utility foundation funding for battery testing and grid electrification labs."
-      },
-      "match_tier": "EXPANSION",
-      "match_tier_label": "\u26a1 Strategic Expansion",
-      "current_asset": "Grid-Tied Battery Energy Storage Testbed & Clean Hydrogen Microgrid Emulator",
-      "future_capability": "Second-life EV battery grid storage racks, hydrogen fuel cell backup power integration, and student clean energy capstones.",
-      "incumbency_basis": "Regional utility foundation clean energy & battery storage university partnership"
-    },
-    {
-      "id": "dominion-energy-foundation-clean-hydrogen",
-      "agency": "DOMINION ENERGY CHARITABLE FOUNDATION",
-      "category": "CAPEX",
-      "title": "Dominion Energy Charitable Foundation (Ohio) Higher Ed Clean Hydrogen & Battery Grants",
-      "ceiling": "$25,000 - $150,000",
-      "deadline": "Annual Cycle",
-      "score": "96% Fit",
-      "synopsis": "Direct Dominion Energy Charitable Foundation CyberGrants application portal funding higher education STEM programs, clean hydrogen blending/storage research, battery energy storage labs, and environmental engineering.",
-      "pitch": "Direct CyberGrants application portal where university PIs and lab directors submit proposals for hydrogen and battery education/research grants.",
-      "url": "https://www.dominionenergy.com/about/our-company/charitable-foundation",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Accredited Higher Education Institutions in Ohio and Dominion Energy service states.",
-      "source_tier": "PRIVATE_FOUNDATION",
-      "source_tier_label": "\ud83c\udfe2 CORPORATE / OEM DONOR",
-      "previous_winners": [
-        {
-          "winner": "Clean Hydrogen & Electrochemical Propulsion Group",
-          "affiliation": "The Ohio State University",
-          "role": "Hydrogen Storage & Fuel Cell Engineering PIs"
-        },
-        {
-          "winner": "Virginia Clean Energy & Hydrogen Consortium",
-          "affiliation": "Virginia Tech",
-          "role": "Renewable Hydrogen & Battery Testbed Directors"
-        }
-      ],
-      "previous_recipient": {
-        "institution": "The Ohio State University (Clean Hydrogen & Electrochemical Propulsion Group) & Virginia Tech",
-        "award_year": "2025",
-        "amount_or_hardware": "$25,000 - $150,000",
-        "use_case": "Direct CyberGrants application portal where university PIs and lab directors submit proposals for hydrogen and battery education/research grants."
       },
       "match_tier": "EXPANSION",
       "match_tier_label": "\u26a1 Strategic Expansion",

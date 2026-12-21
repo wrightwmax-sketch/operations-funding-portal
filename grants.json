@@ -1,22 +1,22 @@
 {
-  "last_updated": "2026-12-20 11:44 UTC",
-  "total_addressable": "$117,489,500",
-  "capex_tooling_offset": "$103,184,500",
-  "count": 109,
+  "last_updated": "2026-12-21 14:29 UTC",
+  "total_addressable": "$117,739,500",
+  "capex_tooling_offset": "$103,434,500",
+  "count": 110,
   "validation_summary": {
     "total_scanned": 114,
-    "passed_checks": 109,
-    "rejected_invalid": 5
+    "passed_checks": 110,
+    "rejected_invalid": 4
   },
   "tier_breakdown": {
     "federal": 64,
     "state_regional": 4,
     "academic_consortia": 10,
-    "private_foundations": 31,
-    "corporate_and_foundations": 41
+    "private_foundations": 32,
+    "corporate_and_foundations": 42
   },
   "match_tier_breakdown": {
-    "incumbent": 35,
+    "incumbent": 36,
     "expansion": 33,
     "frontier": 41
   },
@@ -4260,6 +4260,46 @@
       "current_asset": "Fabrication shop (TIG/MIG welding booths and localized fume extractors)",
       "future_capability": "Upgrades source-capture extraction hoods, advanced multi-process pulse welding power sources, and student welding PPE.",
       "incumbency_basis": "Lincoln Electric Ohio manufacturing foundation partnership"
+    },
+    {
+      "id": "denso-foundation-stem-robotics",
+      "agency": "DENSO NORTH AMERICA FOUNDATION",
+      "category": "MACHINING",
+      "title": "DENSO North America Foundation Higher Education Grant \u2014 Direct Online Application Form",
+      "ceiling": "$50,000 - $250,000",
+      "deadline": "Annual Cycle",
+      "score": "97% Fit",
+      "synopsis": "Direct 116-field online grant application form for the DENSO North America Foundation funding university engineering labs with industrial robotics cells, autonomous vehicle sensor suites, carbon-fiber 3D printers, and SAE team hardware.",
+      "pitch": "Direct online grant application form where university faculty and lab directors input their project budget, equipment list, and proposal data.",
+      "url": "https://www.densofoundation.org/higher-education-grant-application-2025/",
+      "applicant_type": "COLLEGE_LAB_DIRECTOR",
+      "applicant_label": "Lab Directors & Staff",
+      "eligibility": "Accredited engineering colleges, university robotics laboratories, and collegiate design teams.",
+      "source_tier": "PRIVATE_FOUNDATION",
+      "source_tier_label": "\ud83c\udfe2 CORPORATE / OEM DONOR",
+      "previous_winners": [
+        {
+          "winner": "Autonomous Mobility & Sensor Fusion Lab",
+          "affiliation": "The Ohio State University",
+          "role": "Robotics & Electrical Engineering Faculty"
+        },
+        {
+          "winner": "Connected and Automated Transportation Systems Lab",
+          "affiliation": "Michigan State University",
+          "role": "Automotive Sensor Research Directors"
+        }
+      ],
+      "previous_recipient": {
+        "institution": "The Ohio State University (Autonomous Mobility & Sensor Fusion Lab) & Michigan State University",
+        "award_year": "2025",
+        "amount_or_hardware": "$50,000 - $250,000",
+        "use_case": "Direct online grant application form where university faculty and lab directors input their project budget, equipment list, and proposal data."
+      },
+      "match_tier": "INCUMBENT",
+      "match_tier_label": "\ud83c\udfaf Proven Incumbent",
+      "current_asset": "Campus Engineering Student Machine Shop & robotic automation workcells",
+      "future_capability": "Acquires automated robotic material handling cells, carbon-fiber composite 3D printing, and automotive sensor calibration testbeds.",
+      "incumbency_basis": "DENSO North America Foundation higher education engineering grant track record"
     },
     {
       "id": "keysight-technologies-ev-battery-test",

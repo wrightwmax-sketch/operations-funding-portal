@@ -1,24 +1,24 @@
 {
-  "last_updated": "2026-12-21 14:29 UTC",
-  "total_addressable": "$117,739,500",
-  "capex_tooling_offset": "$103,434,500",
-  "count": 110,
+  "last_updated": "2026-12-22 13:37 UTC",
+  "total_addressable": "$118,689,500",
+  "capex_tooling_offset": "$104,384,500",
+  "count": 108,
   "validation_summary": {
-    "total_scanned": 114,
-    "passed_checks": 110,
-    "rejected_invalid": 4
+    "total_scanned": 115,
+    "passed_checks": 108,
+    "rejected_invalid": 7
   },
   "tier_breakdown": {
-    "federal": 64,
+    "federal": 65,
     "state_regional": 4,
     "academic_consortia": 10,
-    "private_foundations": 32,
-    "corporate_and_foundations": 42
+    "private_foundations": 29,
+    "corporate_and_foundations": 39
   },
   "match_tier_breakdown": {
-    "incumbent": 36,
-    "expansion": 33,
-    "frontier": 41
+    "incumbent": 33,
+    "expansion": 32,
+    "frontier": 43
   },
   "grants": [
     {
@@ -627,7 +627,7 @@
       "category": "CAPEX",
       "title": "NRL Long Range Broad Agency Announcement (BAA) for Basic and Applied Research",
       "ceiling": "$250,000 - $1,500,000",
-      "deadline": "12/30/2026",
+      "deadline": "09/30/2027",
       "score": "82% Fit",
       "synopsis": "Federal solicitation #N00173-24-S-BA01 issued by Naval Research Laboratory. Supports clean hydrogen production, water electrolysis, cryogenic/high-pressure H2 storage tanks, hydrogen combustion/fuel cell propulsion, and H2 sensors.",
       "pitch": "Funds university hydrogen generation, storage, safety sensors, and fuel cell powertrain testbeds.",
@@ -672,6 +672,46 @@
       "synopsis": "Federal solicitation #EPA-OAR-OTAQ-26-01 issued by Environmental Protection Agency. Supports clean hydrogen production, water electrolysis, cryogenic/high-pressure H2 storage tanks, hydrogen combustion/fuel cell propulsion, and H2 sensors.",
       "pitch": "Funds university hydrogen generation, storage, safety sensors, and fuel cell powertrain testbeds.",
       "url": "https://www.grants.gov/search-results-detail/363936",
+      "applicant_type": "COLLEGE_INSTITUTIONAL",
+      "applicant_label": "College / University (Institutional)",
+      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
+      "source_tier": "FEDERAL_AGENCY",
+      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
+      "previous_recipient": {
+        "institution": "Big Ten / R1 Engineering Consortium Peers (Purdue, UMich, Penn State)",
+        "award_year": "2025",
+        "amount_or_hardware": "$150,000 - $750,000",
+        "use_case": "Direct federal institutional CapEx and workforce training hardware allocation."
+      },
+      "previous_winners": [
+        {
+          "winner": "College of Automotive & Mobility Research Laboratories Laboratories",
+          "affiliation": "The Ohio State University",
+          "role": "Senior Engineering Faculty & Facility Managers"
+        },
+        {
+          "winner": "Advanced Technology Development Center",
+          "affiliation": "Purdue University",
+          "role": "Collegiate Research Laboratory Directors"
+        }
+      ],
+      "match_tier": "FRONTIER",
+      "match_tier_label": "\ud83d\udd2d Frontier Moonshot",
+      "current_asset": "University research laboratories and engineering experimental facilities",
+      "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
+      "incumbency_basis": "Competitive federal research solicitation"
+    },
+    {
+      "id": "gov-364471",
+      "agency": "OFFICE OF SCIENCE",
+      "category": "CAPEX",
+      "title": "Early Career Research Program (ECRP)",
+      "ceiling": "$250,000 - $1,500,000",
+      "deadline": "04/01/2027",
+      "score": "76% Fit",
+      "synopsis": "Federal solicitation #DE-FOA-0003666 issued by Office of Science. Supports clean hydrogen production, water electrolysis, cryogenic/high-pressure H2 storage tanks, hydrogen combustion/fuel cell propulsion, and H2 sensors.",
+      "pitch": "Funds university hydrogen generation, storage, safety sensors, and fuel cell powertrain testbeds.",
+      "url": "https://www.grants.gov/search-results-detail/364471",
       "applicant_type": "COLLEGE_INSTITUTIONAL",
       "applicant_label": "College / University (Institutional)",
       "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
@@ -940,6 +980,46 @@
       "current_asset": "University research laboratories and engineering experimental facilities",
       "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
       "incumbency_basis": "Competitive federal research solicitation"
+    },
+    {
+      "id": "gov-363242",
+      "agency": "69A345 OFFICE OF THE UNDER SECRETARY FOR POLICY",
+      "category": "CAPEX",
+      "title": "FY26 US DOT Drone Infrastructure Inspection Grants (DIIG) Program",
+      "ceiling": "$250,000 - $1,500,000",
+      "deadline": "02/19/2027",
+      "score": "74% Fit",
+      "synopsis": "Federal solicitation #DOT-HASS-FY26-DIIG issued by 69A345 Office of the Under Secretary for Policy. Supports next-generation lithium-ion, solid-state, and sodium-ion battery cells, high-voltage battery cyclers, thermal runaway containment, and EV energy storage.",
+      "pitch": "Funds advanced battery cell prototyping, multi-channel cycler racks, abuse testing chambers, and solid-state electrolyte research.",
+      "url": "https://www.grants.gov/search-results-detail/363242",
+      "applicant_type": "COLLEGE_INSTITUTIONAL",
+      "applicant_label": "College / University (Institutional)",
+      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
+      "source_tier": "FEDERAL_AGENCY",
+      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
+      "previous_recipient": {
+        "institution": "Big Ten / R1 Engineering Consortium Peers (Purdue, UMich, Penn State)",
+        "award_year": "2025",
+        "amount_or_hardware": "$150,000 - $750,000",
+        "use_case": "Direct federal institutional CapEx and workforce training hardware allocation."
+      },
+      "previous_winners": [
+        {
+          "winner": "College of Automotive & Mobility Research Laboratories Laboratories",
+          "affiliation": "The Ohio State University",
+          "role": "Senior Engineering Faculty & Facility Managers"
+        },
+        {
+          "winner": "Advanced Technology Development Center",
+          "affiliation": "Purdue University",
+          "role": "Collegiate Research Laboratory Directors"
+        }
+      ],
+      "match_tier": "FRONTIER",
+      "match_tier_label": "\ud83d\udd2d Frontier Moonshot",
+      "current_asset": "OSU College of Engineering interdisciplinary research centers",
+      "future_capability": "Multi-million dollar regional automotive testbed infrastructure establishing next-gen national testing hub.",
+      "incumbency_basis": "Major competitive institutional research infrastructure grant"
     },
     {
       "id": "gov-364330",
@@ -2342,46 +2422,6 @@
       "incumbency_basis": "Competitive federal research solicitation"
     },
     {
-      "id": "gov-359782",
-      "agency": "DARPA - TACTICAL TECHNOLOGY OFFICE",
-      "category": "CAPEX",
-      "title": "TTO Office Wide (OW) BAA 2025",
-      "ceiling": "$250,000 - $1,500,000",
-      "deadline": "12/22/2026",
-      "score": "86% Fit",
-      "synopsis": "DARPA competitive solicitation #HR001125S0011 issued by DARPA - Tactical Technology Office. Underwrites university research testbeds for novel materials characterization, autonomous mobility algorithms, and high-performance hardware prototyping equipment. Supports naval power propulsion systems, composite machining, autonomous vehicle telemetry, and structural test equipment.",
-      "pitch": "Acquires naval power systems, maritime composite machining, and structural test fixtures with full federal backing.",
-      "url": "https://www.grants.gov/search-results-detail/359782",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
-      "source_tier": "FEDERAL_AGENCY",
-      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
-      "previous_recipient": {
-        "institution": "Virginia Tech & University of Michigan Aerospace/Auto Labs",
-        "award_year": "2025",
-        "amount_or_hardware": "$250,000 - $850,000",
-        "use_case": "Acquired composite fabrication tooling, telemetry DAQ rigs, and uncrewed flight/ground vehicle test equipment."
-      },
-      "previous_winners": [
-        {
-          "winner": "College of Automotive & Mobility Research Laboratories Laboratories",
-          "affiliation": "The Ohio State University",
-          "role": "Senior Engineering Faculty & Facility Managers"
-        },
-        {
-          "winner": "Advanced Technology Development Center",
-          "affiliation": "Purdue University",
-          "role": "Collegiate Research Laboratory Directors"
-        }
-      ],
-      "match_tier": "EXPANSION",
-      "match_tier_label": "\u26a1 Strategic Expansion",
-      "current_asset": "Composite autoclave tables, rapid machining cells, and uncrewed vehicle telemetry rigs",
-      "future_capability": "Extreme environment hardware proof-of-concept prototyping for autonomous ground vehicles and novel materials.",
-      "incumbency_basis": "Defense manufacturing and uncrewed systems research scope"
-    },
-    {
       "id": "gov-356605",
       "agency": "OFFICE OF NAVAL RESEARCH",
       "category": "CAPEX",
@@ -3582,46 +3622,6 @@
       "incumbency_basis": "NSF CBET Thermal Transport Processes & battery safety research alignment"
     },
     {
-      "id": "columbus-foundation-central-ohio-stem-capex",
-      "agency": "THE COLUMBUS FOUNDATION & PAUL G. DUKE FOUNDATION \u2014 COLUMBUS, OH",
-      "category": "CAPEX",
-      "title": "The Columbus Foundation (Central Ohio Corporate Funds) \u2014 Direct Foundant Grant Application Portal",
-      "ceiling": "$25,000 - $250,000",
-      "deadline": "Rolling Cycle",
-      "score": "98% Fit",
-      "synopsis": "Direct Foundant Grant Lifecycle Manager login and application portal for The Columbus Foundation and its supporting foundations (including the Paul G. Duke Foundation and Central Ohio corporate donor funds from Battelle, Worthington Enterprises, and AEP), funding Central Ohio university STEM, clean energy, and workforce initiatives.",
-      "pitch": "Direct Foundant grant portal right in Columbus, Ohio for OSU-affiliated 501(c)(3) programs, clean energy capstones, and regional workforce labs.",
-      "url": "https://www.grantinterface.com/Home/Logon?urlkey=columbusfdn",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Central Ohio / Columbus Institutions (The Ohio State University Foundation & Affiliated Research Centers).",
-      "source_tier": "PRIVATE_FOUNDATION",
-      "source_tier_label": "\ud83c\udfe2 CORPORATE / OEM DONOR",
-      "previous_winners": [
-        {
-          "winner": "College of Engineering Experiential Learning & Clean Energy Labs",
-          "affiliation": "The Ohio State University",
-          "role": "Central Ohio Engineering Workforce & Lab Directors"
-        },
-        {
-          "winner": "Advanced Manufacturing & Clean Tech Center",
-          "affiliation": "Columbus State Community College",
-          "role": "Battery & Semiconductor Technician Instructors"
-        }
-      ],
-      "previous_recipient": {
-        "institution": "The Ohio State University (College of Engineering Experiential Learning & Clean Energy Labs) & Columbus State Community College",
-        "award_year": "2025",
-        "amount_or_hardware": "$25,000 - $250,000",
-        "use_case": "Direct Foundant grant portal right in Columbus, Ohio for OSU-affiliated 501(c)(3) programs, clean energy capstones, and regional workforce labs."
-      },
-      "match_tier": "INCUMBENT",
-      "match_tier_label": "\ud83c\udfaf Proven Incumbent",
-      "current_asset": "The Ohio State University Battery, Hydrogen Fuel Cell, High-Voltage Grid & Metallurgy Laboratories",
-      "future_capability": "Direct Ohio corporate & foundation funding for OSU hydrogen blending/fuel cell testbeds, grid-scale battery cyclers, EV electrical steels, and student teams.",
-      "incumbency_basis": "Direct Ohio corporate/foundation partnership with The Ohio State University College of Engineering"
-    },
-    {
       "id": "cleveland-foundation-ohio-clean-energy-mfg",
       "agency": "THE CLEVELAND FOUNDATION \u2014 OHIO GRANTS GATEWAY",
       "category": "CAPEX",
@@ -3654,86 +3654,6 @@
         "award_year": "2025",
         "amount_or_hardware": "$50,000 - $300,000",
         "use_case": "Direct online grantee registration and application portal for Ohio university consortia and clean energy laboratories."
-      },
-      "match_tier": "INCUMBENT",
-      "match_tier_label": "\ud83c\udfaf Proven Incumbent",
-      "current_asset": "The Ohio State University Battery, Hydrogen Fuel Cell, High-Voltage Grid & Metallurgy Laboratories",
-      "future_capability": "Direct Ohio corporate & foundation funding for OSU hydrogen blending/fuel cell testbeds, grid-scale battery cyclers, EV electrical steels, and student teams.",
-      "incumbency_basis": "Direct Ohio corporate/foundation partnership with The Ohio State University College of Engineering"
-    },
-    {
-      "id": "stark-cf-ohio-fuel-cell-corridor-timken",
-      "agency": "STARK COMMUNITY FOUNDATION (OHIO FUEL CELL CORRIDOR \u2014 CANTON, OH)",
-      "category": "CAPEX",
-      "title": "Stark Community Foundation (Canton, OH) \u2014 Ohio Hydrogen Fuel Cell Corridor & Industrial Engineering Grant Portal",
-      "ceiling": "$25,000 - $150,000",
-      "deadline": "Rolling Cycle",
-      "score": "98% Fit",
-      "synopsis": "Direct Foundant Grant Lifecycle Manager application portal for the Stark Community Foundation in Canton, Ohio (hub of SARTA's zero-emission hydrogen fuel cell transit fleet and Timken industrial engineering funds), supporting Ohio hydrogen fuel cell testing, drivetrain bearings, and technical education.",
-      "pitch": "Direct Foundant online application portal supporting Ohio university partnerships along the Canton-Columbus Hydrogen Fuel Cell Corridor.",
-      "url": "https://www.grantinterface.com/Home/Logon?urlkey=starkcf",
-      "applicant_type": "COLLEGE_CONSORTIUM",
-      "applicant_label": "College-Industry Consortia",
-      "eligibility": "Ohio Universities, Hydrogen Fuel Cell Consortia, and Regional Technical Education Partners.",
-      "source_tier": "PRIVATE_FOUNDATION",
-      "source_tier_label": "\ud83c\udfe2 CORPORATE / OEM DONOR",
-      "previous_winners": [
-        {
-          "winner": "Ohio Fuel Cell Coalition & Heavy-Duty H2 Powertrain Lab",
-          "affiliation": "The Ohio State University",
-          "role": "Hydrogen Fuel Cell Transit & Drivetrain Researchers"
-        },
-        {
-          "winner": "Fuel Cell Prototyping & Testing Center",
-          "affiliation": "Stark State College",
-          "role": "Hydrogen Fuel Cell Technician Program Directors"
-        }
-      ],
-      "previous_recipient": {
-        "institution": "The Ohio State University (Ohio Fuel Cell Coalition & Heavy-Duty H2 Powertrain Lab) & Stark State College",
-        "award_year": "2025",
-        "amount_or_hardware": "$25,000 - $150,000",
-        "use_case": "Direct Foundant online application portal supporting Ohio university partnerships along the Canton-Columbus Hydrogen Fuel Cell Corridor."
-      },
-      "match_tier": "INCUMBENT",
-      "match_tier_label": "\ud83c\udfaf Proven Incumbent",
-      "current_asset": "The Ohio State University Battery, Hydrogen Fuel Cell, High-Voltage Grid & Metallurgy Laboratories",
-      "future_capability": "Direct Ohio corporate & foundation funding for OSU hydrogen blending/fuel cell testbeds, grid-scale battery cyclers, EV electrical steels, and student teams.",
-      "incumbency_basis": "Direct Ohio corporate/foundation partnership with The Ohio State University College of Engineering"
-    },
-    {
-      "id": "toledo-cf-nw-ohio-solar-battery-mobility",
-      "agency": "GREATER TOLEDO COMMUNITY FOUNDATION (NW OHIO SOLAR, BATTERY & H2 CORRIDOR)",
-      "category": "CAPEX",
-      "title": "Greater Toledo Community Foundation \u2014 NW Ohio Battery, Hydrogen, Solar & Mobility Grant Portal",
-      "ceiling": "$25,000 - $150,000",
-      "deadline": "Rolling Cycle",
-      "score": "98% Fit",
-      "synopsis": "Direct Foundant Grant Lifecycle Manager application portal administering corporate and regional funds across Northwest Ohio's clean energy corridor (Owens Corning composites, Dana e-propulsion/fuel cell bipolar plates, and thin-film solar/battery storage).",
-      "pitch": "Direct Foundant online grant portal for Ohio university researchers collaborating with Northwest Ohio automotive, battery, and hydrogen manufacturers.",
-      "url": "https://www.grantinterface.com/Home/Logon?urlkey=toledocf",
-      "applicant_type": "COLLEGE_CONSORTIUM",
-      "applicant_label": "College-Industry Consortia",
-      "eligibility": "Ohio Universities, Clean Energy Research Consortia, and Mobility Workforce Programs.",
-      "source_tier": "PRIVATE_FOUNDATION",
-      "source_tier_label": "\ud83c\udfe2 CORPORATE / OEM DONOR",
-      "previous_winners": [
-        {
-          "winner": "Photovoltaic, Battery Storage & E-Mobility Consortium",
-          "affiliation": "The Ohio State University / University of Toledo",
-          "role": "Solar-to-Hydrogen & Battery Storage Faculty PIs"
-        },
-        {
-          "winner": "Composite Pressure Vessel & EV Propulsion Lab",
-          "affiliation": "Bowling Green State University",
-          "role": "Lightweight H2 Storage & Mechatronics Researchers"
-        }
-      ],
-      "previous_recipient": {
-        "institution": "The Ohio State University / University of Toledo (Photovoltaic, Battery Storage & E-Mobility Consortium) & Bowling Green State University",
-        "award_year": "2025",
-        "amount_or_hardware": "$25,000 - $150,000",
-        "use_case": "Direct Foundant online grant portal for Ohio university researchers collaborating with Northwest Ohio automotive, battery, and hydrogen manufacturers."
       },
       "match_tier": "INCUMBENT",
       "match_tier_label": "\ud83c\udfaf Proven Incumbent",

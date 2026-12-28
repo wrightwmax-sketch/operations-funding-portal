@@ -1,15 +1,15 @@
 {
-  "last_updated": "2026-12-27 12:46 UTC",
-  "total_addressable": "$120,189,500",
-  "capex_tooling_offset": "$105,884,500",
-  "count": 109,
+  "last_updated": "2026-12-28 15:45 UTC",
+  "total_addressable": "$118,689,500",
+  "capex_tooling_offset": "$104,384,500",
+  "count": 108,
   "validation_summary": {
-    "total_scanned": 115,
-    "passed_checks": 109,
+    "total_scanned": 114,
+    "passed_checks": 108,
     "rejected_invalid": 6
   },
   "tier_breakdown": {
-    "federal": 66,
+    "federal": 65,
     "state_regional": 4,
     "academic_consortia": 10,
     "private_foundations": 29,
@@ -17,7 +17,7 @@
   },
   "match_tier_breakdown": {
     "incumbent": 34,
-    "expansion": 32,
+    "expansion": 31,
     "frontier": 43
   },
   "grants": [
@@ -1900,46 +1900,6 @@
       "current_asset": "University research laboratories and engineering experimental facilities",
       "future_capability": "Expands collegiate research instrumentation and experimental capabilities into emerging domains.",
       "incumbency_basis": "Competitive federal research solicitation"
-    },
-    {
-      "id": "gov-364171",
-      "agency": "DOT-FEDERAL MOTOR CARRIER SAFETY ADMINISTRATION",
-      "category": "CAPEX",
-      "title": "FY 2027 Crash Causal Factors Program",
-      "ceiling": "$250,000 - $1,500,000",
-      "deadline": "12/28/2026",
-      "score": "93% Fit",
-      "synopsis": "Federal solicitation #FM-CCFP-27-001 issued by DOT-Federal Motor Carrier Safety Administration. Supports electric vehicle battery propulsion testing, high-voltage battery cyclers, dynamometer instrumentation, and automotive workforce hardware.",
-      "pitch": "Secures federal capital funding for high-voltage EV battery test cells, propulsion dynamometers, and electrification hardware.",
-      "url": "https://www.grants.gov/search-results-detail/364171",
-      "applicant_type": "COLLEGE_INSTITUTIONAL",
-      "applicant_label": "College / University (Institutional)",
-      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
-      "source_tier": "FEDERAL_AGENCY",
-      "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
-      "previous_recipient": {
-        "institution": "Big Ten / R1 Engineering Consortium Peers (Purdue, UMich, Penn State)",
-        "award_year": "2025",
-        "amount_or_hardware": "$150,000 - $750,000",
-        "use_case": "Direct federal institutional CapEx and workforce training hardware allocation."
-      },
-      "previous_winners": [
-        {
-          "winner": "College of Automotive & Mobility Research Laboratories Laboratories",
-          "affiliation": "The Ohio State University",
-          "role": "Senior Engineering Faculty & Facility Managers"
-        },
-        {
-          "winner": "Advanced Technology Development Center",
-          "affiliation": "Purdue University",
-          "role": "Collegiate Research Laboratory Directors"
-        }
-      ],
-      "match_tier": "EXPANSION",
-      "match_tier_label": "\u26a1 Strategic Expansion",
-      "current_asset": "Campus Engineering machine shops and technical workforce training bays",
-      "future_capability": "Shop floor digital readout systems, automated tool presetters, and metrology calibration standards.",
-      "incumbency_basis": "NIST Manufacturing USA and MEP advanced manufacturing partnership"
     },
     {
       "id": "gov-361080",

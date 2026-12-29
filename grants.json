@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-28 15:45 UTC",
+  "last_updated": "2026-12-29 14:40 UTC",
   "total_addressable": "$118,689,500",
-  "capex_tooling_offset": "$104,384,500",
+  "capex_tooling_offset": "$105,884,500",
   "count": 108,
   "validation_summary": {
     "total_scanned": 114,
@@ -1904,17 +1904,17 @@
     {
       "id": "gov-361080",
       "agency": "ENGINEER RESEARCH AND DEVELOPMENT CENTER",
-      "category": "STUDENT",
+      "category": "CAPEX",
       "title": "ERDC Broad Agency Announcement",
       "ceiling": "$250,000 - $1,500,000",
       "deadline": "01/01/2027",
       "score": "76% Fit",
-      "synopsis": "Federal solicitation #W912HZ26S0001 issued by Engineer Research and Development Center. Supports collegiate engineering vehicle design competition teams, Formula SAE, Baja SAE, EcoCAR, and hands-on capstone prototyping equipment.",
-      "pitch": "Directly finances student engineering build spaces, vehicle design competition hardware, and multidisciplinary prototyping labs.",
+      "synopsis": "Federal solicitation #W912HZ26S0001 issued by Engineer Research and Development Center. Supports electric vehicle battery propulsion testing, high-voltage battery cyclers, dynamometer instrumentation, and automotive workforce hardware.",
+      "pitch": "Secures federal capital funding for high-voltage EV battery test cells, propulsion dynamometers, and electrification hardware.",
       "url": "https://www.grants.gov/search-results-detail/361080",
-      "applicant_type": "COLLEGE_STUDENT_TEAM",
-      "applicant_label": "Student Engineering Teams",
-      "eligibility": "Collegiate Student Competition Teams (Formula SAE, Baja SAE, EcoCAR, Capstone Clubs)",
+      "applicant_type": "COLLEGE_INSTITUTIONAL",
+      "applicant_label": "College / University (Institutional)",
+      "eligibility": "Accredited Colleges & Universities (Sponsored Research, Deans & Dept Chairs)",
       "source_tier": "FEDERAL_AGENCY",
       "source_tier_label": "\ud83c\udfdb\ufe0f FEDERAL GRANT",
       "previous_recipient": {
@@ -1925,14 +1925,14 @@
       },
       "previous_winners": [
         {
-          "winner": "Formula Buckeye Racing (Formula SAE)",
+          "winner": "College of Automotive & Mobility Research Laboratories Laboratories",
           "affiliation": "The Ohio State University",
-          "role": "Collegiate Student Engineering Team"
+          "role": "Senior Engineering Faculty & Facility Managers"
         },
         {
-          "winner": "Illini Motorsports",
-          "affiliation": "University of Illinois Urbana-Champaign",
-          "role": "Undergraduate Vehicle Design Leads"
+          "winner": "Advanced Technology Development Center",
+          "affiliation": "Purdue University",
+          "role": "Collegiate Research Laboratory Directors"
         }
       ],
       "match_tier": "FRONTIER",

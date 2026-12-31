@@ -1,22 +1,22 @@
 {
-  "last_updated": "2026-12-30 13:47 UTC",
-  "total_addressable": "$118,664,500",
-  "capex_tooling_offset": "$105,859,500",
-  "count": 107,
+  "last_updated": "2026-12-31 13:59 UTC",
+  "total_addressable": "$118,689,500",
+  "capex_tooling_offset": "$105,884,500",
+  "count": 108,
   "validation_summary": {
     "total_scanned": 114,
-    "passed_checks": 107,
-    "rejected_invalid": 7
+    "passed_checks": 108,
+    "rejected_invalid": 6
   },
   "tier_breakdown": {
     "federal": 65,
     "state_regional": 4,
     "academic_consortia": 10,
-    "private_foundations": 28,
-    "corporate_and_foundations": 38
+    "private_foundations": 29,
+    "corporate_and_foundations": 39
   },
   "match_tier_breakdown": {
-    "incumbent": 33,
+    "incumbent": 34,
     "expansion": 31,
     "frontier": 43
   },
@@ -4260,6 +4260,46 @@
       "current_asset": "West Campus Electrification Labs and battery cycling racks",
       "future_capability": "High-voltage 1000V SiC inverter dynamic testbench and multi-channel battery cell cycler instrumentation.",
       "incumbency_basis": "Keysight Technologies university engineering laboratory equipment grants"
+    },
+    {
+      "id": "markforged-composite-metal-additive",
+      "agency": "POLYMAKER COLLEGIATE SPONSORSHIP",
+      "category": "MACHINING",
+      "title": "Polymaker Collegiate Student Team 3D Printing & Composite Filament Sponsorship Form",
+      "ceiling": "$5,000 - $25,000",
+      "deadline": "Rolling Cycle",
+      "score": "96% Fit",
+      "synopsis": "Direct 34-field online sponsorship application form providing Formula SAE, Baja SAE, and collegiate engineering teams with carbon-fiber reinforced nylon, high-temperature engineering filaments, and rapid prototyping materials.",
+      "pitch": "Direct online sponsorship application form where student teams input their team profile and material needs to win 3D printing sponsorships.",
+      "url": "https://shop.polymaker.com/pages/contact-sponsorship",
+      "applicant_type": "COLLEGE_STUDENT_TEAM",
+      "applicant_label": "Student Engineering Teams",
+      "eligibility": "Collegiate engineering design competition teams (Formula SAE, Baja SAE, Aero Design) and university makerspaces.",
+      "source_tier": "PRIVATE_FOUNDATION",
+      "source_tier_label": "\ud83c\udfe2 CORPORATE / OEM DONOR",
+      "previous_winners": [
+        {
+          "winner": "Formula Buckeye Racing Composite Tooling Division",
+          "affiliation": "The Ohio State University",
+          "role": "Student Additive Manufacturing Leads"
+        },
+        {
+          "winner": "MIT Motorsports",
+          "affiliation": "Massachusetts Institute of Technology",
+          "role": "Chassis & Upright Design Leads"
+        }
+      ],
+      "previous_recipient": {
+        "institution": "The Ohio State University (Formula Buckeye Racing Composite Tooling Division) & Massachusetts Institute of Technology",
+        "award_year": "2025",
+        "amount_or_hardware": "$5,000 - $25,000",
+        "use_case": "Direct online sponsorship application form where student teams input their team profile and material needs to win 3D printing sponsorships."
+      },
+      "match_tier": "INCUMBENT",
+      "match_tier_label": "\ud83c\udfaf Proven Incumbent",
+      "current_asset": "Campus Engineering prototyping bays and composite fabrication equipment",
+      "future_capability": "Industrial continuous carbon-fiber 3D printer for lightweight structural racecar uprights and aero components.",
+      "incumbency_basis": "Standard composite 3D printing equipment utilized across Formula SAE teams"
     },
     {
       "id": "magna-international-mobility-sponsorship",
